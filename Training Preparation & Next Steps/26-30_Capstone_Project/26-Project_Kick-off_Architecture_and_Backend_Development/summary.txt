@@ -1,0 +1,1 @@
+Define project requirements, identify application components, design cloud-native architecture, select AWS services and configure the Git repository.

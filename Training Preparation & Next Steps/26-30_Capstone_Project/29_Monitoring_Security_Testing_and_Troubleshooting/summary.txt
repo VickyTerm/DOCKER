@@ -1,0 +1,2 @@
+Configure CloudWatch monitoring, logs, alarms and X-Ray tracing. Apply IAM least-privilege permissions and implement secrets management.
+

@@ -1,0 +1,1 @@
+Implement SQS messaging, SNS notifications and Step Functions workflows. Integrate application components and test communication.
